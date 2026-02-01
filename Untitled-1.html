@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<body>
+    <center>
+        <h1> MIDE TU PRESION ARTERIAL</h1><hr>
+        <img src="Tabla.png" width="500">
+
+    </center>
+    <script>
+       let fre, dia, sis;
+
+fre = parseInt(prompt("Deme la Frecuencia: "));
+dia = parseFloat(prompt("Deme su dato Diastólico: "));
+sis = Number(prompt("Deme su dato Sistólico: "));
+
+// Hipotensión
+if (fre >= 50 && fre <= 60 && dia < 60 && sis < 90) {
+    alert("TIENES HIPOTENSIÓN");
+    document.write("<center>"+"<b>"+"<h1>"+"<font color='#5E8EFF'>"+"TIENE HIPOTENSIÓN" + "</font>"+"</h1>"+"</b>"+"</center>");
+} 
+// Normal
+else if (fre >= 60 && fre <= 80 && dia >= 60 && dia <= 79 && sis >= 90 && sis <= 119) {
+    alert("TIENES PRESIÓN NORMAL");
+    document.write("<center>"+"<b>"+"<h1>"+"<font color='#2ecc71'>"+"TIENES PRESIÓN NORMAL" + "</font>"+"</h1>"+"</b>"+"</center>");
+} 
+//  Normal Alta
+else if (fre >= 70 && fre <= 85 && dia >= 60 && dia <= 79 && sis >= 120 && sis <= 129) {
+    alert("TIENES PRESIÓN NORMAL ALTA");
+    document.write("<center>"+"<b>"+"<h1>"+"<font color='#f1c40f'>"+"TIENES PRESIÓN NORMAL ALTA" + "</font>"+"</h1>"+"</b>"+"</center>");
+}
+//  Hipertensión Grado 1
+else if (fre >= 75 && fre <= 90 || dia >= 80 && dia <= 89 || sis >= 130 && sis <= 139) {
+    alert("TIENES HIPERTENSIÓN GRADO 1");
+    document.write("<center>"+"<b>"+"<h1>"+"<font color='#e67e22'>"+"TIENES HIPERTENSIÓN GRADO 1" + "</font>"+"</h1>"+"</b>"+"</center>");
+}
+//  Hipertensión Grado 2
+else if (fre >= 80 && fre <= 100 || dia >= 90 && dia <= 119 || sis >= 140 && sis <= 179) {
+    alert("TIENES HIPERTENSIÓN GRADO 2");
+    document.write("<center>"+"<b>"+"<h1>"+"<font color='#e74c3c'>"+"TIENES HIPERTENSIÓN GRADO 2" + "</font>"+"</h1>"+"</b>"+"</center>");
+}
+//   Crisis Hipertensiva
+else if (fre > 100 || dia >= 120 || sis >= 180) {
+    alert("¡CRISIS HIPERTENSIVA!");
+    document.write("<center>"+"<b>"+"<h1>"+"<font color='#8b0000'>"+"CRISIS HIPERTENSIVA" + "</font>"+"</h1>"+"</b>"+"</center>");
+}
+else {
+    alert("VALORES FUERA DE RANGO");
+};
+    </script>
+</body>
+</html>
